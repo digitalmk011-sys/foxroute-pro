@@ -8,4 +8,6 @@ V1.4.1: lista salva antes da otimização; revisão de candidatos aproximados se
 
 V1.4.3: geocodificação antecipada no cadastro, fila de consultas e reaproveitamento em sessão. Usa Nominatim existente para testes; produção requer provedor autorizado para volume.
 
-V1.4.4: Geoapify via Worker central, sem chave no cliente; pontos inicial e final via Worker. Versão de teste: endpoint público ainda requer autenticação e limites antes de comercializar.
+V1.4.5: Geoapify via Worker central, sem chave no cliente; pontos inicial e final via Worker. Versão de teste: endpoint público ainda requer autenticação e limites antes de comercializar.
+
+V1.4.5: validação geográfica antes de salvar novos pacotes no modo escanear e criar rota; botão de áudio persistente. Listas antigas/importadas podem exigir revisão.
