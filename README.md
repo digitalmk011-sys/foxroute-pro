@@ -13,3 +13,5 @@ V1.4.7: Geoapify via Worker central, sem chave no cliente; pontos inicial e fina
 V1.4.7: validação geográfica antes de salvar novos pacotes no modo escanear e criar rota; botão de áudio persistente. Listas antigas/importadas podem exigir revisão.
 
 V1.4.7: busca limitada de números vizinhos, confirmação aproximada, exportação XLSX independente, compartilhamento e abertura de URL configurável do RotaPro. Importação automática não implementada.
+
+V1.4.8: salvamento sem bloqueio geográfico; localização automática, rota parcial com agrupamento textual dos não localizados. Coordenadas aproximadas exportadas em colunas de referência, deixando Latitude/Longitude vazias para nova busca no app receptor. ViaCEP único automático.
