@@ -6,4 +6,4 @@ V1.3.3: consulta ViaCEP opcional no cadastro inteligente e em cada item importad
 
 V1.4.1: lista salva antes da otimização; revisão de candidatos aproximados sem digitar coordenadas. Pendências impedem numeração definitiva.
 
-V1.4.2: geocodificação antecipada no cadastro, fila de consultas e reaproveitamento em sessão. Usa Nominatim existente para testes; produção requer provedor autorizado para volume.
+V1.4.3: geocodificação antecipada no cadastro, fila de consultas e reaproveitamento em sessão. Usa Nominatim existente para testes; produção requer provedor autorizado para volume.
