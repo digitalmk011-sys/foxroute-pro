@@ -1,3 +1,5 @@
 FoxRoute Pro V1.0 experimental. Publique todos os arquivos na raiz de um novo repositório GitHub Pages. Cadastro convencional adaptado da V1.9.5, separado das listas inteligentes. Scanner ZXing, XLSX e OCR dependem de bibliotecas CDN. Roteirização por vizinho mais próximo em linha reta, não por ruas. Para lotes grandes use coordenadas previamente fornecidas; consulta Nominatim interativa apenas para testes pequenos, sujeita a limites e confirmação. Não é versão comercial. Teste câmera, impressão, exportação e validação no celular. Não publique planilhas de clientes no GitHub.
 
 V1.1: destino final persistente e melhoria 2-opt com extremos fixos.
+
+V1.3.3: consulta ViaCEP opcional no cadastro inteligente e em cada item importado; seleção de rua, cidade, bairro e CEP. Número não validado pelo ViaCEP. Geolocalização separada.
