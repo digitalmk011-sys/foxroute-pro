@@ -3,3 +3,7 @@ FoxRoute Pro V1.0 experimental. Publique todos os arquivos na raiz de um novo re
 V1.1: destino final persistente e melhoria 2-opt com extremos fixos.
 
 V1.3.3: consulta ViaCEP opcional no cadastro inteligente e em cada item importado; seleção de rua, cidade, bairro e CEP. Número não validado pelo ViaCEP. Geolocalização separada.
+
+V1.4.1: lista salva antes da otimização; revisão de candidatos aproximados sem digitar coordenadas. Pendências impedem numeração definitiva.
+
+V1.4.2: geocodificação antecipada no cadastro, fila de consultas e reaproveitamento em sessão. Usa Nominatim existente para testes; produção requer provedor autorizado para volume.
