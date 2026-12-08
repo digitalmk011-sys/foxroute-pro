@@ -17,3 +17,5 @@ V1.4.9: busca limitada de números vizinhos, confirmação aproximada, exportaç
 V1.5.0: busca progressiva até 32 números alternativos, referência de rua sem limite de diferença numérica, revisão filtrada após pesquisar toda a lista.
 
 V1.5.2: normalização de coordenadas importadas, pesquisa de pendências em até três filas com orçamento global de 45 segundos, prévia de sequência quando restam pendências.
+
+V1.5.3: download XLSX liberado após roteirização, com aviso de organização pendente e sem alterar a lista.
