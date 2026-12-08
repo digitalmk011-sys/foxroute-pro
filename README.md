@@ -15,3 +15,5 @@ V1.4.9: validação geográfica antes de salvar novos pacotes no modo escanear e
 V1.4.9: busca limitada de números vizinhos, confirmação aproximada, exportação XLSX independente, compartilhamento e abertura de URL configurável do RotaPro. Importação automática não implementada.
 
 V1.5.0: busca progressiva até 32 números alternativos, referência de rua sem limite de diferença numérica, revisão filtrada após pesquisar toda a lista.
+
+V1.5.2: normalização de coordenadas importadas, pesquisa de pendências em até três filas com orçamento global de 45 segundos, prévia de sequência quando restam pendências.
