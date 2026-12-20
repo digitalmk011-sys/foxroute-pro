@@ -19,3 +19,5 @@ V1.5.0: busca progressiva até 32 números alternativos, referência de rua sem 
 V1.5.2: normalização de coordenadas importadas, pesquisa de pendências em até três filas com orçamento global de 45 segundos, prévia de sequência quando restam pendências.
 
 V1.5.3: download XLSX liberado após roteirização, com aviso de organização pendente e sem alterar a lista.
+
+V1.5.4: comparação local de três percursos por distância em linha reta, com partida e destino fixos. Mesmo endereço e cidade em até 25 m recebem números individuais consecutivos.
