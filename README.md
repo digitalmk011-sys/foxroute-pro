@@ -21,3 +21,7 @@ V1.5.2: normalização de coordenadas importadas, pesquisa de pendências em at�
 V1.5.3: download XLSX liberado após roteirização, com aviso de organização pendente e sem alterar a lista.
 
 V1.5.4: comparação local de três percursos por distância em linha reta, com partida e destino fixos. Mesmo endereço e cidade em até 25 m recebem números individuais consecutivos.
+
+V1.5.5: números ditados, consulta alternativa ao Photon, sugestão por ViaCEP e confirmação de referências aproximadas no cadastro inteligente. Teste com microfone e internet no celular.
+
+V1.5.6: busca alternativa pelo nome da rua e seleção da referência mais próxima por numeração. Confira as linhas com status Aproximado na entrega.
