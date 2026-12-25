@@ -27,3 +27,7 @@ V1.5.5: números ditados, consulta alternativa ao Photon, sugestão por ViaCEP e
 V1.5.6: busca alternativa pelo nome da rua e seleção da referência mais próxima por numeração. Confira as linhas com status Aproximado na entrega.
 
 V1.5.7: busca ampliada, confiança no Excel e na lista. Estimativa linear entre números da mesma paridade com intervalo de até 100 e distância de 5 a 150 m. Após otimizar, use Confirmar GPS na entrega na entrada do endereço. Precisão exigida de até 40 m. O ponto é salvo neste navegador e tem prioridade ao gerar novas rotas para o mesmo endereço, cidade e UF.
+
+V1.5.8 — Integração com o RotaPro 3.31. Após finalizar a organização, o entregador pode enviar a lista com a sequência individual, os códigos e as coordenadas. As correções de GPS compatíveis ficam disponíveis para futuras rotas no mesmo navegador e aparelho.
+
+V1.5.9 — O botão **Enviar ao RotaPro** abre diretamente o [RotaPro](https://digitalmk011-sys.github.io/rotapro2/), inclusive no primeiro envio. A lista do RotaPro deve estar vazia para receber as entregas.
