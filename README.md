@@ -25,3 +25,5 @@ V1.5.4: comparação local de três percursos por distância em linha reta, com 
 V1.5.5: números ditados, consulta alternativa ao Photon, sugestão por ViaCEP e confirmação de referências aproximadas no cadastro inteligente. Teste com microfone e internet no celular.
 
 V1.5.6: busca alternativa pelo nome da rua e seleção da referência mais próxima por numeração. Confira as linhas com status Aproximado na entrega.
+
+V1.5.7: busca ampliada, confiança no Excel e na lista. Estimativa linear entre números da mesma paridade com intervalo de até 100 e distância de 5 a 150 m. Após otimizar, use Confirmar GPS na entrega na entrada do endereço. Precisão exigida de até 40 m. O ponto é salvo neste navegador e tem prioridade ao gerar novas rotas para o mesmo endereço, cidade e UF.
