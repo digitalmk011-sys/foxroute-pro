@@ -31,3 +31,5 @@ V1.5.7: busca ampliada, confiança no Excel e na lista. Estimativa linear entre 
 V1.5.8 — Integração com o RotaPro 3.31. Após finalizar a organização, o entregador pode enviar a lista com a sequência individual, os códigos e as coordenadas. As correções de GPS compatíveis ficam disponíveis para futuras rotas no mesmo navegador e aparelho.
 
 V1.5.9 — O botão **Enviar ao RotaPro** abre diretamente o [RotaPro](https://digitalmk011-sys.github.io/rotapro2/), inclusive no primeiro envio. A lista do RotaPro deve estar vazia para receber as entregas.
+
+V1.5.10 — Lotes parciais. Após a roteirização inicial, escaneie os pacotes ou confirme manualmente cada código digitado. Baixar Excel, compartilhar e enviar ao RotaPro pedem confirmação para recalcular apenas o lote. Sequence original identifica a etiqueta anterior. Após salvar ou transferir, use Iniciar outro lote para limpar a seleção. A lista completa continua disponível.
