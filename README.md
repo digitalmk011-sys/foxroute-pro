@@ -36,8 +36,10 @@ V1.5.10 — Lotes parciais. Após a roteirização inicial, escaneie os pacotes 
 
 V1.5.11 — Cadastro por voz. Reconhecimento de datas por extenso, em algarismos e números romanos nos nomes de ruas. Tratamento de bairro e cidade após o número, escolha entre resultados ambíguos e mensagens de falha de consulta. Confira o texto antes de salvar. Dite rua, número, bairro e cidade. O complemento falado após a palavra apartamento, bloco ou complemento é descartado na busca e no endereço cadastrado.
 
-V1.5.15 — Cadastro inteligente com consultas paralelas de CEP, Geoapify e Photon, interrupção de buscas de coordenadas ao editar o endereço e prazo de 8,5 s para a busca de coordenadas. Sugestão de grafia opcional em etapa separada.
+V1.5.16 — Cadastro inteligente com consultas paralelas de CEP, Geoapify e Photon, interrupção de buscas de coordenadas ao editar o endereço e prazo de 8,5 s para a busca de coordenadas. Sugestão de grafia opcional em etapa separada.
 
 
 
-V1.5.15 • Pesquisa Google de reserva pelo Worker foxroute-google. Configure o servidor separadamente.
+V1.5.16 • Pesquisa Google de reserva pelo Worker foxroute-google. Configure o servidor separadamente.
+
+V1.5.16 • Correção da grafia no cadastro manual e por voz. O original aparece na lista. Confira referências aproximadas e use Editar endereço antes de roteirizar. O GPS confirmado permanece separado. Referência de Atalaia PR para Agenor Sanvezzo em https://www.atalaia.pr.gov.br/documentos/anexo_licitacao/dispensa-de-lcitacao-no34-2024552402.pdf
