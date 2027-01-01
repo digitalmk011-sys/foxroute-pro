@@ -42,4 +42,8 @@ V1.5.16 — Cadastro inteligente com consultas paralelas de CEP, Geoapify e Phot
 
 V1.5.16 • Pesquisa Google de reserva pelo Worker foxroute-google. Configure o servidor separadamente.
 
-V1.5.16 • Correção da grafia no cadastro manual e por voz. O original aparece na lista. Confira referências aproximadas e use Editar endereço antes de roteirizar. O GPS confirmado permanece separado. Referência de Atalaia PR para Agenor Sanvezzo em https://www.atalaia.pr.gov.br/documentos/anexo_licitacao/dispensa-de-lcitacao-no34-2024552402.pdf
+V1.5.16 • Correção da grafia no cadastro manual e por voz. O original aparece na lista. Confira referências aproximadas e use Editar endereço antes de roteirizar. O GPS confirmado permanece separado.
+V1.5.17 • Ruas por município e comparação fonética
+Fonte dos nomes municipais: IBGE, CNEFE, Censo 2022. https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/
+Ao confirmar a cidade, confira a quantidade de referências. A primeira consulta depende de rede, suporte do navegador e arquivo municipal compatível (até 5 MB compactado e 32 MB descompactado). A lista de nomes é salva no navegador. Cadastros antigos e nomes divergentes podem exigir revisão. A busca online continua disponível se o arquivo falhar.
+Teste com duas grafias semelhantes. Confira as sugestões na lista antes de roteirizar. O número deve permanecer igual. Uma sugestão de nome não valida a coordenada.
