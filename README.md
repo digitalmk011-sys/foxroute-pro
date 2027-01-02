@@ -47,3 +47,8 @@ V1.5.17 • Ruas por município e comparação fonética
 Fonte dos nomes municipais: IBGE, CNEFE, Censo 2022. https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/
 Ao confirmar a cidade, confira a quantidade de referências. A primeira consulta depende de rede, suporte do navegador e arquivo municipal compatível (até 5 MB compactado e 32 MB descompactado). A lista de nomes é salva no navegador. Cadastros antigos e nomes divergentes podem exigir revisão. A busca online continua disponível se o arquivo falhar.
 Teste com duas grafias semelhantes. Confira as sugestões na lista antes de roteirizar. O número deve permanecer igual. Uma sugestão de nome não valida a coordenada.
+
+V1.5.18 • Localidades e referências do CNEFE 2022
+Para ditar, informe rua, número, a palavra bairro, nome do bairro e cidade.
+O bairro ordena as sugestões. Confira pela etiqueta. Os pontos do Censo são aproximados e exigem conferência no destino. O aplicativo considera número simples sem modificador, NV_GEO_COORD 1, coordenada válida e registro único no recorte consultado. O GPS confirmado tem prioridade.
+Arquivos municipais grandes ou incompatíveis continuam com a pesquisa online. O cache de referências municipais é limitado. Para testar, confira a versão no cabeçalho e a contagem de logradouros. Compare uma entrega conhecida com GPS antes de usar em rota real.
